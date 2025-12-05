@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SMKN 4 PEKANBARU - Sekolah Menengah Kejuruan</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+      <div
+        class="container mx-auto px-4 py-3 flex justify-between items-center"
+      >
+        <!-- Logo -->
+        <div class="flex items-center">
+          <img
+            src="logo.png"
+            alt="Logo SMKN4 pku"
+            class="mr-3"
+            width="50"
+            height="50"
+          />
+          <div>
+            <h1 class="text-lg font-bold text-gray-800">SMKN 4 Pekanbaru</h1>
+            <p class="text-xs text-gray-600">Sekolah Menengah Kejuruan</p>
+          </div>
+        </div>
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex space-x-8">
+          <a href="index.html" class="text-gray-800 hover:text-green-700 font-medium"
+            >Beranda</a
+          >
+          <a
+            href="guru.html"
+            class="text-gray-800 hover:text-green-700 font-medium"
+            >Guru</a
+          >
+          <a
+            href="berita.html"
+            class="text-gray-800 hover:text-green-700 font-medium"
+            >Berita</a
+          >
+          <a
+            href="ppdb.html"
+            class="text-gray-800 hover:text-green-700 font-medium"
+            >PPDB</a
+          >
+          <a
+            href="#contact"
+            class="text-gray-800 hover:text-green-700 font-medium"
+            >Kontak</a
+          >
+        </div>
+        <!-- Hamburger Icon -->
+        <button
+          id="menu-toggle"
+          class="md:hidden text-gray-800 focus:outline-none"
+        >
+          <i class="fas fa-bars text-xl"></i>
+        </button>
+      </div>
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="md:hidden hidden px-4 pb-4">
+        <a
+          href="index.html"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >Beranda</a
+        >
+        <a
+          href="guru.html"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >Guru</a
+        >
+        <a
+          href="berita.html"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >Berita</a
+        >
+        <a
+          href="ppdb.html"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >PPDB</a
+        >
+        <a
+          href="#contact"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >Kontak</a
+        >
+      </div>
+    </nav>
+
+   <!-- ================= NEW PPDB HERO ================= -->
+<section class="ppdbLux-hero">
+    <div class="ppdbLux-bg"></div>
+
+    <div class="ppdbLux-container">
+        <div class="ppdbLux-content">
+            <h1 class="ppdbLux-title">Penerimaan Peserta Didik Baru</h1>
+            <p class="ppdbLux-desc">
+                Masuk ke lingkungan pendidikan terbaik dengan fasilitas berkualitas,
+                program keahlian unggulan, serta pengalaman belajar berstandar industri.
+            </p>
+
+            <a href="#nama" class="ppdbLux-btn">Mulai Pendaftaran</a>
+        </div>
+    </div>
+</section>
+
+<!-- ================= INFO PPDB ================= -->
+<!-- ================= ULTRA LUXURY PPDB INFORMATION ================= -->
+<section class="lux-ppdb-info">
+    <h2 class="lux-title">✨ Informasi PPDB</h2>
+
+    <div class="lux-info-grid">
+
+        <!-- CARD 1 -->
+        <div class="lux-info-card">
+            <div class="lux-icon-box">
+                <i class="fas fa-calendar-alt"></i>
+            </div>
+            <h3 class="lux-card-title">Jadwal Pendaftaran</h3>
+            <p class="lux-card-text">
+                Pendaftaran dibuka mulai <strong>1 Juni – 15 Juli 2025</strong>, tersedia jalur online dan offline.
+            </p>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="lux-info-card">
+            <div class="lux-icon-box">
+                <i class="fas fa-file-signature"></i>
+            </div>
+            <h3 class="lux-card-title">Syarat Pendaftaran</h3>
+            <ul class="lux-list">
+                <li>Fotokopi rapor semester 1–5</li>
+                <li>Fotokopi KK & Akta Kelahiran</li>
+                <li>Pas foto terbaru</li>
+                <li>Mengisi formulir pendaftaran online</li>
+            </ul>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="lux-info-card">
+            <div class="lux-icon-box">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+            <h3 class="lux-card-title">Program Keahlian</h3>
+            <ul class="lux-list">
+                <li>Teknik Komputer & Jaringan</li>
+                <li>Akuntansi & Keuangan</li>
+                <li>Desain Komunikasi Visual</li>
+                <li>Kriya Tekstil & Rotan</li>
+                <li>Tata Busana</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= PROSES PPDB ================= -->
+<!-- ================= ALUR PENDAFTARAN – ULTRA LUXURY ================= -->
+<section class="lux-alur-section">
+    <h2 class="lux-title">Alur Pendaftaran</h2>
+
+    <div class="lux-alur-wrapper">
+
+        <div class="lux-step">
+            <div class="lux-step-number">01</div>
+            <h4 class="lux-step-title">Daftar Akun</h4>
+            <p class="lux-step-desc">Buat akun PPDB melalui portal resmi sekolah.</p>
+        </div>
+
+        <div class="lux-step">
+            <div class="lux-step-number">02</div>
+            <h4 class="lux-step-title">Lengkapi Formulir</h4>
+            <p class="lux-step-desc">Isi biodata lengkap dan unggah seluruh persyaratan.</p>
+        </div>
+
+        <div class="lux-step">
+            <div class="lux-step-number">03</div>
+            <h4 class="lux-step-title">Verifikasi Berkas</h4>
+            <p class="lux-step-desc">Panitia akan melakukan pengecekan & validasi data.</p>
+        </div>
+
+        <div class="lux-step">
+            <div class="lux-step-number">04</div>
+            <h4 class="lux-step-title">Pengumuman</h4>
+            <p class="lux-step-desc">Pengumuman hasil PPDB sesuai jadwal yang telah ditentukan.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= FORM DAFTAR ================= -->
+<main class="form-container">
+    <h1 class="form-title">Formulir Pendaftaran</h1>
+
+    <form id="ppdbForm" novalidate>
+      <div class="form-group">
+        <label for="nama">Nama Lengkap <span class="required">*</span></label>
+        <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required />
+        <small class="error-msg"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Aktif <span class="required">*</span></label>
+        <input type="email" id="email" name="email" placeholder="Masukkan email" required />
+        <small class="error-msg"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="hp">Nomor HP <span class="required">*</span></label>
+        <input type="tel" id="hp" name="hp" placeholder="Masukkan nomor HP" required pattern="^\+?\d{9,15}$" />
+        <small class="error-msg">Masukkan Nomor Hp Yang Valid</small>
+      </div>
+
+      <div class="form-group">
+        <label for="umur">Umur <span class="required">*</span></label>
+        <input type="number" id="umur" name="umur" placeholder="Masukkan umur" required min="12" max="25" />
+        <small class="error-msg">Masukkan Umur Anda Yang Sebenarnya</small>
+      </div>
+
+      <div class="form-group">
+        <label for="jurusan">Pilih Jurusan <span class="required">*</span></label>
+        <select id="jurusan" name="jurusan" required>
+          <option value="">-- Pilih Jurusan --</option>
+          <option value="Teknik Komputer & Jaringan">Teknik Komputer & Jaringan</option>
+          <option value="Desain Dan Produksi Busana">Desain Dan Produksi Busana</option>
+          <option value="Desain Komunikasi Visual">Desain Komunikasi Visual</option>
+          <option value="Kriya Tekstil & Rotan">Kriya Tekstil & Rotan</option>
+          <option value="Akutansi">Akutansi</option>
+          <option value="Desain Pemodelan Dan Informasi Bangunan">Desain Pemodelan Dan Informasi Bangunan</option>
+          <option value="Teknik Konstruksi Dan Perumahan">Teknik Konstruksi Dan Perumahan</option>
+          <option value="Kriya Kreatif Kayu Dan Rotan">Kriya Kreatif Kayu Dan Rotan</option>
+        </select>
+        <small class="error-msg"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="dokumen">Upload Dokumen Pendukung (PDF, JPG, PNG) <span class="required">*</span></label>
+        <input
+          type="file"
+          id="dokumen"
+          name="dokumen"
+          accept=".pdf, .jpg, .jpeg, .png"
+          multiple
+          required
+        />
+        <small class="error-msg"></small>
+      </div>
+
+      <button type="submit" class="btn-submit">Kirim Formulir</button>
+    </form>
+  </main>
+
+
+     <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Tentang Sekolah -->
+          <div>
+            <h3 class="text-xl font-bold mb-4">Tentang Kami</h3>
+            <p class="text-gray-400 mb-4">
+              SMKN 4 Pekanbaru adalah sekolah menengah Kejuruan yang mendidik muridnya dengan
+              fokus pada pengembangan kompetensi teknologi informasi.
+            </p>
+           <div class="flex space-x-4">
+  <a href="https://facebook.com/SMKN 4 Pekanbaru" target="_blank" class="text-gray-400 hover:text-green-500 text-xl">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+
+  <a href="https://twitter.com" target="_blank" class="text-gray-400 hover:text-green-500 text-xl">
+    <i class="fab fa-twitter"></i>
+  </a>
+
+  <a href="https://instagram.com/@smknegeri4pekanbaru" target="_blank" class="text-gray-400 hover:text-green-500 text-xl">
+    <i class="fab fa-instagram"></i>
+  </a>
+
+  <a href="https://youtube.com" target="_blank" class="text-gray-400 hover:text-green-500 text-xl">
+    <i class="fab fa-youtube"></i>
+  </a>
+</div>
+
+          </div>
+
+          <!-- Link Cepat -->
+          <div>
+            <h3 class="text-xl font-bold mb-4">Link Cepat</h3>
+            <ul class="space-y-2">
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500"
+                  >Pendaftaran Online</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500"
+                  >Jadwal Pembelajaran</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500"
+                  >Kalender Akademik</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500"
+                  >E-Learning</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500">Karir</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Berita Terbaru -->
+          <div>
+            <h3 class="text-xl font-bold mb-4">Berita Terbaru</h3>
+            <div class="space-y-4">
+              <div>
+                <a href="#" class="text-green-500 hover:underline">
+                  Siswa SMKN 4 Pekanbaru Juara Umum Kompetisi LKBB
+                </a>
+                <p class="text-gray-500 text-sm">15 Mei 2023</p>
+              </div>
+              <div>
+                <a href="#" class="text-green-500 hover:underline">
+                  Peluncuran Program Baru: Kelas Intensif Coding
+                </a>
+                <p class="text-gray-500 text-sm">2 April 2023</p>
+              </div>
+              <div>
+                <a href="#" class="text-green-500 hover:underline">
+                  Kegiatan Merayakan Hari Ulang Tahun SMKN 4 Pekanbaru
+                </a>
+                <p class="text-gray-500 text-sm">15 Oktober 2025</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400"
+        >
+          <p>&copy; 2025 SMKN 4 Pekanbaru. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button
+      id="backToTop"
+      class="fixed bottom-8 right-8 bg-green-600 text-white p-3 rounded-full shadow-lg opacity-0 invisible transition-all duration-300"
+    >
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>

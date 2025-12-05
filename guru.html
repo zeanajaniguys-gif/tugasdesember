@@ -1,0 +1,1336 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SMKN 4 PEKANBARU - Sekolah Menengah Kejuruan</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+      <div
+        class="container mx-auto px-4 py-3 flex justify-between items-center"
+      >
+        <!-- Logo -->
+        <div class="flex items-center">
+          <img
+            src="logo.png"
+            alt="Logo SMKN4 pku"
+            class="mr-3"
+            width="50"
+            height="50"
+          />
+          <div>
+            <h1 class="text-lg font-bold text-gray-800">SMKN 4 Pekanbaru</h1>
+            <p class="text-xs text-gray-600">Sekolah Menengah Kejuruan</p>
+          </div>
+        </div>
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex space-x-8">
+          <a href="index.html" class="text-gray-800 hover:text-green-700 font-medium"
+            >Beranda</a
+          >
+          <a
+            href="guru.html"
+            class="text-gray-800 hover:text-green-700 font-medium"
+            >Guru</a
+          >
+          <a
+            href="berita.html"
+            class="text-gray-800 hover:text-green-700 font-medium"
+            >Berita</a
+          >
+          <a
+            href="ppdb.html"
+            class="text-gray-800 hover:text-green-700 font-medium"
+            >PPDB</a
+          >
+          <a
+            href="#contact"
+            class="text-gray-800 hover:text-green-700 font-medium"
+            >Kontak</a
+          >
+        </div>
+        <!-- Hamburger Icon -->
+        <button
+          id="menu-toggle"
+          class="md:hidden text-gray-800 focus:outline-none"
+        >
+          <i class="fas fa-bars text-xl"></i>
+        </button>
+      </div>
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="md:hidden hidden px-4 pb-4">
+        <a
+          href="index.html"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >Beranda</a
+        >
+        <a
+          href="guru.html"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >Guru</a
+        >
+        <a
+          href="berita.html"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >Berita</a
+        >
+        <a
+          href="ppdb.html"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >PPDB</a
+        >
+        <a
+          href="#contact"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >Kontak</a
+        >
+      </div>
+    </nav>
+
+  <main class="container">
+
+    <!-- Kepala Sekolah -->
+    <section class="staff-group">
+      <h2 class="group-title">Kepala Sekolah</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="kepsek.jpg" alt="Djunaidi" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Djunaidi</h3>
+            <p>Kepala Sekolah</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wakil Kepala Sekolah -->
+    <section class="staff-group">
+      <h2 class="group-title">Wakil Kepala Sekolah</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="ahmad.webp" alt="Ahmad Husaini" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Ahmad Husaini</h3>
+            <p>Waka. Kurikulum</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="bambang.webp" alt="Bambang Sungkowo" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Bambang Sungkowo</h3>
+            <p>Waka. Kesiswaan</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="puspita.jpg" alt="Puspita Sari" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Puspita Sari</h3>
+            <p>Waka. Humas</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="muanam.webp" alt="Muanam Suroto" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Muanam Suroto</h3>
+            <p>Waka. Sarana Prasarana</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kepala Jurusan -->
+    <section class="staff-group">
+      <h2 class="group-title">Kepala Jurusan</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="devi.webp" alt="Devi Yeza Febria" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Devi Yeza Febria</h3>
+            <p>Ka. Bisnis Konstruksi dan Properti</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="dedi.webp" alt="Dedi Supriadi" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Dedi Supriadi</h3>
+            <p>Ka. Teknik Komputer dan Jaringan</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="suryati.webp" alt="Suryati" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Suryati</h3>
+            <p>Ka. Akuntansi Keuangan Lembaga</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="elsi.webp" alt="Elsi Gusta" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Elsi Gusta</h3>
+            <p>Ka. Desain dan Produk Kreatif Kriya</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="ramli.jpg" alt="Muhamad Ramli" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Muhamad Ramli</h3>
+            <p>Ka. Desain Komunikasi Visual</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="heftanti.jpg" alt="Heftanti" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Heftanti</h3>
+            <p>Ka. Tata Busana</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kepala Bengkel -->
+    <section class="staff-group">
+      <h2 class="group-title">Kepala Bengkel</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="heni.jpg" alt="Heni Susanti" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Heni Susanti</h3>
+            <p>Kabeng. Bisnis Konstruksi dan Properti</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="arismen.jpg" alt="Arismen" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Arismen</h3>
+            <p>Kabeng. Teknik Komputer dan Jaringan</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="meri.jpg" alt="Meriati" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Meriati</h3>
+            <p>Kabeng. Akuntansi Keuangan dan Lembaga</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="yenti.webp" alt="Yenti Handa" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Yenti Handa</h3>
+            <p>Kabeng. Kriya Kreatif Batik dan Tekstil</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="rahmaya.webp" alt="Rahmayanis" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Rahmayanis</h3>
+            <p>Kabeng. Kriya Kreatif Kayu dan Rotan</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="topan.webp" alt="Topan Wahyu Pamungkas" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Topan Wahyu Pamungkas</h3>
+            <p>Kabeng. Desain Komunikasi Visual</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="octa.webp" alt="Octa Fitriani" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Octa Fitriani</h3>
+            <p>Kabeng. Tata Busana</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pembina dan Koordinator -->
+    <section class="staff-group">
+      <h2 class="group-title">Pembina & Koordinator</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="parida.webp" alt="S.Parida" class="staff-photo" />
+          <div class="staff-info">
+            <h3>S.Parida</h3>
+            <p>Pembina OSIS</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="elvi.webp" alt="Elvi Syamsuriyetti" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Elvi Syamsuriyetti</h3>
+            <p>Koord. Guru Umum</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="fatmawati.webp" alt="Fatmawati" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Fatmawati</h3>
+            <p>Koord. Guru BP/BK</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="delna.webp" alt="Delna Fitri Tamsin" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Delna Fitri Tamsin</h3>
+            <p>Pembina UKS</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="adi.webp" alt="Adi Purnama" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Adi Purnama</h3>
+            <p>Manager Unit Produksi</p>
+          </div>
+        </div>
+         <div class="staff-card">
+          <img src="pak arismen.jpg" alt="Arismen" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Arismen</h3>
+            <p>Ka. Media Center</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kepala Labor & Perpustakaan -->
+    <section class="staff-group">
+      <h2 class="group-title">Kepala Laboratorium & Perpustakaan</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="fitri.webp" alt="Fitri Ningsih" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Fitri Ningsih</h3>
+            <p>Ka. Labor Informatika</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="mersi.webp" alt="Mersioneri Erhit" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Mersioneri Erhit</h3>
+            <p>Ka. Perpustakaan</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guru Pendidikan Agama dan Budi Pekerti -->
+    <section class="staff-group">
+      <h2 class="group-title">Guru Pendidikan Agama dan Budi Pekerti</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="sparida.webp" alt="S. Parida" class="staff-photo" />
+          <div class="staff-info">
+            <h3>S. Parida</h3>
+            <p>Guru Agama Islam</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="yudi.webp" alt="Yudi Hariyanto" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Yudi Hariyanto</h3>
+            <p>Guru Agama Islam</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="syaiful.webp" alt="Syaiful Bakri" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Syaiful Bakri</h3>
+            <p>Guru Agama Islam</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="edi.webp" alt="Edi Slamat" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Edi Slamat</h3>
+            <p>Guru Agama Islam</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="putri.webp" alt="Putri Madona" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Putri Madona</h3>
+            <p>Guru Agama Islam</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="meri.webp" alt="Meri Br Nambela" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Meri Br Nambela</h3>
+            <p>Guru Agama Kristen</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guru Pendidikan Pancasila dan Kewarganegaraan (PPKn) -->
+    <section class="staff-group">
+      <h2 class="group-title">Guru Pendidikan Pancasila dan Kewarganegaraan (PPKn)</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="yolinda.webp" alt="Yolinda" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Yolinda</h3>
+            <p>Guru PPKn</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="rubi.webp" alt="Rubiah" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Rubiah</h3>
+            <p>Guru PPKn</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="sefria.webp" alt="Sefria Eka Putri" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Sefria Eka Putri</h3>
+            <p>Guru PPKn</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="syaf.jpg" alt="Syafwalni" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Syafwalni</h3>
+            <p>Guru PPKn</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guru Bahasa Indonesia -->
+    <section class="staff-group">
+      <h2 class="group-title">Guru Bahasa Indonesia</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="rafli.png" alt="Raflinor" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Raflinor</h3>
+            <p>Guru Bahasa Indonesia</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="erin.webp" alt="Erina" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Erina</h3>
+            <p>Guru Bahasa Indonesia</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="erhit.webp" alt="Mersioneri Erhit" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Mersioneri Erhit</h3>
+            <p>Guru Bahasa Indonesia</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="misbah.jpg" alt="Mishbah Hayati" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Mishbah Hayati</h3>
+            <p>Guru Bahasa Indonesia</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="ulfa.webp" alt="Ulfa Wahyuni" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Ulfa Wahyuni</h3>
+            <p>Guru Bahasa Indonesia</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guru Matematika -->
+    <section class="staff-group">
+      <h2 class="group-title">Guru Matematika</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="ani.webp" alt="Fitriani" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Fitriani</h3>
+            <p>Guru Matematika</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="del.webp" alt="Delna Fitri Tamsin" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Delna Fitri Tamsin</h3>
+            <p>Guru Matematika</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="el.webp" alt="Elvi Hidayati" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Elvi Hidayati</h3>
+            <p>Guru Matematika</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="rid.webp" alt="Rida Agustina" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Rida Agustina</h3>
+            <p>Guru Matematika</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="ning.webp" alt="Fitri Ningsih" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Fitri Ningsih</h3>
+            <p>Guru Matematika</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="yeni.webp" alt="Fitri Yeni" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Fitri Yeni</h3>
+            <p>Guru Matematika</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="vel.webp" alt="Velia Hardayati" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Velia Hardayati</h3>
+            <p>Guru Matematika</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guru Sejarah Indonesia -->
+    <section class="staff-group">
+      <h2 class="group-title">Guru Sejarah Indonesia</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="yulia.webp" alt="Yulia Meta" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Yulia Meta</h3>
+            <p>Guru Sejarah Indonesia</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guru Bahasa Inggris -->
+    <section class="staff-group">
+      <h2 class="group-title">Guru Bahasa Inggris</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="suhandi.webp" alt="Suhandi" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Suhandi</h3>
+            <p>Guru Bahasa Inggris</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="asli.webp" alt="Aslinda" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Aslinda</h3>
+            <p>Guru Bahasa Inggris</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="erlina.webp" alt="Erlinawati" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Erlinawati</h3>
+            <p>Guru Bahasa Inggris</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="dewi.webp" alt="Dewi Komalasari" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Dewi Komalasari</h3>
+            <p>Guru Bahasa Inggris</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="indah.webp" alt="Indah Junika" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Indah Junika</h3>
+            <p>Guru Bahasa Inggris</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="rekha.jpg" alt="Rekha Martini" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Rekha Martini</h3>
+            <p>Guru Bahasa Inggris</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="rizka.jpg" alt="Rizka Ulfah" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Rizka Ulfah</h3>
+            <p>Guru Bahasa Inggris</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guru Seni Budaya -->
+    <section class="staff-group">
+      <h2 class="group-title">Guru Seni Budaya</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="wahyu.webp" alt="Wahyu Putri" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Wahyu Putri</h3>
+            <p>Guru Seni Budaya</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guru Penjas Orkes -->
+    <section class="staff-group">
+      <h2 class="group-title">Guru Pendidikan Jasmani, Olahraga dan Kesehatan (Penjas Orkes)</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="ganda.webp" alt="Gandamana" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Gandamana</h3>
+            <p>Guru Penjas Orkes</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="nopen.webp" alt="Nopen James" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Nopen James</h3>
+            <p>Guru Penjas Orkes</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="deva.jpg" alt="Hadna Deva" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Hadna Deva</h3>
+            <p>Guru Penjas Orkes</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guru Informatika -->
+    <section class="staff-group">
+      <h2 class="group-title">Guru Informatika</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="harma.webp" alt="Harmayeni" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Harmayeni</h3>
+            <p>Guru Informatika</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="nur.jpg" alt="Nurhabibah" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Nurhabibah</h3>
+            <p>Guru Informatika</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guru Projek IPAS -->
+    <section class="staff-group">
+      <h2 class="group-title">Guru Projek IPAS</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="syam.webp" alt="Elvi Syamsuriyetti" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Elvi Syamsuriyetti</h3>
+            <p>Guru Projek IPAS</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="tuty.webp" alt="Tuty Humairah" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Tuty Humairah</h3>
+            <p>Guru Projek IPAS</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="images/darwisah.jpg" alt="Darwisah" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Darwisah</h3>
+            <p>Guru Projek IPAS</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guru Produk Kreatif dan Kewirausahaan (PPKw) -->
+    <section class="staff-group">
+      <h2 class="group-title">Guru Produk Kreatif dan Kewirausahaan (PPKw)</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="ali.webp" alt="Aliumah" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Aliumah</h3>
+            <p>Guru PPKw</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="santi.webp" alt="Santi Julita" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Santi Julita</h3>
+            <p>Guru PPKw</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guru Bimbingan Konsuling (BK) -->
+    <section class="staff-group">
+      <h2 class="group-title">Guru Bimbingan Konsuling (BK)</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="fat.webp" alt="Fatmawati" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Fatmawati</h3>
+            <p>Guru BK</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="af.webp" alt="Afrimaryanti" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Afrimaryanti</h3>
+            <p>Guru BK</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="pelda.webp" alt="Pelda Mayanti" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Pelda Mayanti</h3>
+            <p>Guru BK</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="laila.jpg" alt="Nurlaila" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Nurlaila</h3>
+            <p>Guru BK</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="widta.jpg" alt="Widta Lestari" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Widta Lestari</h3>
+            <p>Guru BK</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="salma.jpg" alt="Salma Dongoran" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Salma Dongoran</h3>
+            <p>Guru BK</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guru Teknik Konstruksi dan Perumahan (TKP) -->
+    <section class="staff-group">
+      <h2 class="group-title">Guru Teknik Konstruksi dan Perumahan (TKP)</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="nazwar.webp" alt="Nazwar" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Nazwar</h3>
+            <p>Guru Produktif BKP</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="bambang.webp" alt="Bambang Sungkowo" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Bambang Sungkowo</h3>
+            <p>Guru Produktif BKP</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="heni.jpg" alt="Heni Susanti" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Heni Susanti</h3>
+            <p>Guru Produktif BKP</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="images/afriandi_putra.jpg" alt="Afriandi Putra" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Afriandi Putra</h3>
+            <p>Guru Produktif BKP</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guru Teknik Jaringan Komputer dan Telekomunikasi (TJKT) -->
+    <section class="staff-group">
+      <h2 class="group-title">Guru Teknik Jaringan Komputer dan Telekomunikasi (TJKT)</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="puspita.jpg" alt="Puspita Sari" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Puspita Sari</h3>
+            <p>Guru Produktif TJKT</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="yosi.webp" alt="Yosi Herlina" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Yosi Herlina</h3>
+            <p>Guru Produktif TJKT</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="rezki.webp" alt="Rezki Gurdi" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Rezki Gurdi</h3>
+            <p>Guru Produktif TJKT</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="reski.webp" alt="Reski Ramadona" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Reski Ramadona</h3>
+            <p>Guru Produktif TJKT</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="sandri.jpg" alt="Sandri Novita Sari" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Sandri Novita Sari</h3>
+            <p>Guru Produktif TJKT</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="riki.webp" alt="Riki Hendrawan" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Riki Hendrawan</h3>
+            <p>Guru Produktif TJKT</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="nova.webp" alt="Nova Rahmi" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Nova Rahmi</h3>
+            <p>Guru Produktif TJKT</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="muanam.webp" alt="Muanam Suroto" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Muanam Suroto</h3>
+            <p>Guru Produktif TJKT</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="arismen.jpg" alt="Arismen" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Arismen</h3>
+            <p>Guru Produktif TJKT</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="ivan.jpg" alt="M. Ivan Aditama" class="staff-photo" />
+          <div class="staff-info">
+            <h3>M. Ivan Aditama</h3>
+            <p>Guru Produktif TJKT</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guru Kriya Kreatif Batik dan Tekstil (KKBT) -->
+    <section class="staff-group">
+      <h2 class="group-title">Guru Kriya Kreatif Batik dan Tekstil (KKBT)</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="yenti.webp" alt="Yenti Handa" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Yenti Handa</h3>
+            <p>Guru Produktif KKBT</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="ahmad.webp" alt="Ahmad Husaini" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Ahmad Husaini</h3>
+            <p>Guru Produktif KKBT</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="rosanna.webp" alt="Rosanna MP" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Rosanna MP</h3>
+            <p>Guru Produktif KKBT</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="isna.webp" alt="Isna Oktaviani" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Isna Oktaviani</h3>
+            <p>Guru Produktif KKBT</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="vivi.webp" alt="Vivi Gusmeliati" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Vivi Gusmeliati</h3>
+            <p>Guru Produktif KKBT</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guru Kriya Kreatif Kayu dan Rotan (KKKR) -->
+    <section class="staff-group">
+      <h2 class="group-title">Guru Kriya Kreatif Kayu dan Rotan (KKKR)</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="mustakim.webp" alt="Mustakim" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Mustakim</h3>
+            <p>Guru Produktif KKKR</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="purnama.webp" alt="Adi Purnama" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Adi Purnama</h3>
+            <p>Guru Produktif KKKR</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="rahmaya.webp" alt="Rahmayanis" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Rahmayanis</h3>
+            <p>Guru Produktif KKKR</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guru Desain Komunikasi Visual (DKV) -->
+    <section class="staff-group">
+      <h2 class="group-title">Guru Desain Komunikasi Visual (DKV)</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="dasril.webp" alt="Dasril" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Dasril</h3>
+            <p>Guru Produktif DKV</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="topan.webp" alt="Topan Wahyu Pamungkas" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Topan Wahyu Pamungkas</h3>
+            <p>Guru Produktif DKV</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="deni.jpg" alt="Deni Rozali" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Deni Rozali</h3>
+            <p>Guru Produktif DKV</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="rahayu.jpg" alt="Fitri Rahayu" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Fitri Rahayu</h3>
+            <p>Guru Produktif DKV</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="sarinah.jpg" alt="Sarinah" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Sarinah</h3>
+            <p>Guru Produktif DKV</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="images/rafela.jpg" alt="Rafela" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Rafela</h3>
+            <p>Guru Produktif DKV</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guru Desain dan Produksi Busana (DPB) -->
+    <section class="staff-group">
+      <h2 class="group-title">Guru Desain dan Produksi Busana (DPB)</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="sarma.webp" alt="Sarma Sitanggang" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Sarma Sitanggang</h3>
+            <p>Guru Produktif TB</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="hami.webp" alt="Hamidatul Huadiah" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Hamidatul Huadiah</h3>
+            <p>Guru Produktif TB</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="kencono.webp" alt="Kencono Rukmi FM" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Kencono Rukmi FM</h3>
+            <p>Guru Produktif TB</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="octa.webp" alt="Octa Fitriyani" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Octa Fitriyani</h3>
+            <p>Guru Produktif TB</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="riasta.jpg" alt="Riasta Riski Daulay" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Riasta Riski Daulay</h3>
+            <p>Guru Produktif TB</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guru Akuntansi -->
+    <section class="staff-group">
+      <h2 class="group-title">Guru Akuntansi</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="irlisma.jpg" alt="Irlisma" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Irlisma</h3>
+            <p>Guru Produktif AKL</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="ika.jpg" alt="Ika Nurika" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Ika Nurika</h3>
+            <p>Guru Produktif AKL</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="meri.jpg" alt="Meriati" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Meriati</h3>
+            <p>Guru Produktif AKL</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="febriati.webp" alt="Febriati Rusyda" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Febriati Rusyda</h3>
+            <p>Guru Produktif AKL</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="siti.jpg" alt="Siti Aisyah" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Siti Aisyah</h3>
+            <p>Guru Produktif AKL</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="ester.webp" alt="Ester Dhea Pujiastuti" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Ester Dhea Pujiastuti</h3>
+            <p>Guru Produktif AKL</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="sufrida.jpg" alt="Sufrida" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Sufrida</h3>
+            <p>Guru Produktif AKL</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="meli.jpg" alt="Meli Suciyana" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Meli Suciyana</h3>
+            <p>Guru Produktif AKL</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="mairinta.jpg" alt="Mairinta" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Mairinta</h3>
+            <p>Guru Produktif AKL</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tenaga Kependidikan (Pegawai) -->
+    <section class="staff-group">
+      <h2 class="group-title">Tenaga Kependidikan (Pegawai)</h2>
+      <div class="staff-list">
+        <div class="staff-card">
+          <img src="fine.jpg" alt="Finerson" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Finerson</h3>
+            <p>Kepala Tata Usaha</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="nasrul.webp" alt="Yunnasrul" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Yunnasrul</h3>
+            <p>Staff Tata Usaha</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="busra.webp" alt="Busra" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Busra</h3>
+            <p>Staff Tata Usaha</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="muslim.webp" alt="Muslim" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Muslim</h3>
+            <p>Staff Tata Usaha</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="nardi.webp" alt="Nardi" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Nardi</h3>
+            <p>Staff Tata Usaha</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="evi.webp" alt="Evi Wulandari" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Evi Wulandari</h3>
+            <p>Staff Tata Usaha</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="andre.webp" alt="Andre Lestiba Putra" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Andre Lestiba Putra</h3>
+            <p>Staff Tata Usaha</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="ichsan.webp" alt="Ichsan Al-Fajri" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Ichsan Al-Fajri</h3>
+            <p>Staff Tata Usaha</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="silvia.webp" alt="Silvia Dwi Kurnia" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Silvia Dwi Kurnia</h3>
+            <p>Staff Tata Usaha</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="lestari.jpg" alt="Putri Lestari" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Putri Lestari</h3>
+            <p>Staff Tata Usaha</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="ramadani.jpg" alt="Elvina Ramadani" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Elvina Ramadani</h3>
+            <p>Staff Tata Usaha</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="desi.webp" alt="Desi Aktari" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Desi Aktari</h3>
+            <p>Staff Tata Usaha</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="m fathur.jpg" alt="M. Fathur Adlin Ikhlas" class="staff-photo" />
+          <div class="staff-info">
+            <h3>M. Fathur Adlin Ikhlas</h3>
+            <p>Toolmen KKBT / Tata Usaha</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="hendra.jpg" alt="Hendra Saputra" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Hendra Saputra</h3>
+            <p>Penjaga Sekolah</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="" alt="Kairul Iksan" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Kairul Iksan</h3>
+            <p>Penjaga Sekolah</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="sri.jpg" alt="Sri Widodo" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Sri Widodo</h3>
+            <p>Toolmen AKL / Tata Usaha</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="lanna.jpg" alt="Lanna" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Lanna</h3>
+            <p>Petugas Kebersihan</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="sonya.jpg" alt="Sonya" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Sonya</h3>
+            <p>Petugas Kebersihan</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="andri.jpg" alt="Andri Ramadani" class="staff-photo" />
+          <div class="staff-info">
+            <h3>Andri Ramadani</h3>
+            <p>Security / Satpam</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+   <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Tentang Sekolah -->
+          <div>
+            <h3 class="text-xl font-bold mb-4">Tentang Kami</h3>
+            <p class="text-gray-400 mb-4">
+              SMKN 4 Pekanbaru adalah sekolah menengah Kejuruan yang mendidik muridnya dengan
+              fokus pada pengembangan kompetensi teknologi informasi.
+            </p>
+             <div class="flex space-x-4">
+  <a href="https://facebook.com/SMKN 4 Pekanbaru" target="_blank" class="text-gray-400 hover:text-green-500 text-xl">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+
+  <a href="https://twitter.com" target="_blank" class="text-gray-400 hover:text-green-500 text-xl">
+    <i class="fab fa-twitter"></i>
+  </a>
+
+  <a href="https://instagram.com/@smknegeri4pekanbaru" target="_blank" class="text-gray-400 hover:text-green-500 text-xl">
+    <i class="fab fa-instagram"></i>
+  </a>
+
+  <a href="https://youtube.com" target="_blank" class="text-gray-400 hover:text-green-500 text-xl">
+    <i class="fab fa-youtube"></i>
+  </a>
+</div>
+
+          </div>
+
+          <!-- Link Cepat -->
+          <div>
+            <h3 class="text-xl font-bold mb-4">Link Cepat</h3>
+            <ul class="space-y-2">
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500"
+                  >Pendaftaran Online</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500"
+                  >Jadwal Pembelajaran</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500"
+                  >Kalender Akademik</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500"
+                  >E-Learning</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500">Karir</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Berita Terbaru -->
+          <div>
+            <h3 class="text-xl font-bold mb-4">Berita Terbaru</h3>
+            <div class="space-y-4">
+              <div>
+                <a href="#" class="text-green-500 hover:underline">
+                  Siswa SMKN 4 Pekanbaru Juara Umum Kompetisi LKBB
+                </a>
+                <p class="text-gray-500 text-sm">15 Mei 2023</p>
+              </div>
+              <div>
+                <a href="#" class="text-green-500 hover:underline">
+                  Peluncuran Program Baru: Kelas Intensif Coding
+                </a>
+                <p class="text-gray-500 text-sm">2 April 2023</p>
+              </div>
+              <div>
+                <a href="#" class="text-green-500 hover:underline">
+                  Kegiatan Merayakan Hari Ulang Tahun SMKN 4 Pekanbaru
+                </a>
+                <p class="text-gray-500 text-sm">15 Oktober 2025</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400"
+        >
+          <p>&copy; 2025 SMKN 4 Pekanbaru. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button
+      id="backToTop"
+      class="fixed bottom-8 right-8 bg-green-600 text-white p-3 rounded-full shadow-lg opacity-0 invisible transition-all duration-300"
+    >
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1314 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SMKN 4 PEKANBARU - Sekolah Menengah Kejuruan</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+      <div
+        class="container mx-auto px-4 py-3 flex justify-between items-center"
+      >
+        <!-- Logo -->
+        <div class="flex items-center">
+          <img
+            src="logo.png"
+            alt="Logo SMKN4 pku"
+            class="mr-3"
+            width="50"
+            height="50"
+          />
+          <div>
+            <h1 class="text-lg font-bold text-gray-800">SMKN 4 Pekanbaru</h1>
+            <p class="text-xs text-gray-600">Sekolah Menengah Kejuruan</p>
+          </div>
+        </div>
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex space-x-8">
+          <a href="index.html" class="text-gray-800 hover:text-green-700 font-medium"
+            >Beranda</a
+          >
+          <a
+            href="guru.html"
+            class="text-gray-800 hover:text-green-700 font-medium"
+            >Guru</a
+          >
+          <a
+            href="berita.html"
+            class="text-gray-800 hover:text-green-700 font-medium"
+            >Berita</a
+          >
+          <a
+            href="ppdb.html"
+            class="text-gray-800 hover:text-green-700 font-medium"
+            >PPDB</a
+          >
+          <a
+            href="#contact"
+            class="text-gray-800 hover:text-green-700 font-medium"
+            >Kontak</a
+          >
+        </div>
+        <!-- Hamburger Icon -->
+        <button
+          id="menu-toggle"
+          class="md:hidden text-gray-800 focus:outline-none"
+        >
+          <i class="fas fa-bars text-xl"></i>
+        </button>
+      </div>
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="md:hidden hidden px-4 pb-4">
+        <a
+          href="index.html"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >Beranda</a
+        >
+        <a
+          href="guru.html"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >Guru</a
+        >
+        <a
+          href="berita.html"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >Berita</a
+        >
+        <a
+          href="ppdb.html"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >PPDB</a
+        >
+        <a
+          href="#contact"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >Kontak</a
+        >
+      </div>
+    </nav>
+
+    <!-- Hero Slider -->
+    <section id="home" class="hero-slider">
+      <!-- Slide 1 -->
+      <div class="slide active">
+        <img
+          src="fotoutama1.jpg"
+          alt="Gedung sekolah SMA IT Nusantara dengan arsitektur modern dan taman hijau"
+          class="w-full h-full object-cover"
+        />
+        <div class="slide-content">
+          <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">
+              SMKN 4 Pekanbaru
+            </h2>
+            <p class="text-lg md:text-xl mb-6">
+              Mencerdaskan Generasi Muda Siswa/i SMKN 4 PEKANBARU
+            </p>
+            <a
+              href="#program"
+              class="btn-primary px-6 py-3 rounded-full font-medium inline-block"
+              >Lihat Program Kami</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide">
+        <img
+          src="fotoutama2.jpeg"
+          alt="Siswa SMA IT Nusantara sedang belajar di laboratorium komputer dengan peralatan modern"
+          class="w-full h-full object-cover"
+        />
+        <div class="slide-content">
+          <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">
+              Pendidikan Berkualitas
+            </h2>
+            <p class="text-lg md:text-xl mb-6">
+              Gabungan kurikulum Merdeka, pendidikan, dan teknologi
+              mutakhir
+            </p>
+            <a
+              href="#profile"
+              class="btn-primary px-6 py-3 rounded-full font-medium inline-block"
+              >Tentang Kami</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="slide">
+        <img
+          src="fotoutama4.jpeg"
+          alt="Kegiatan ekstrakurikuler robotika di SMA IT Nusantara dengan siswa sedang merakit robot"
+          class="w-full h-full object-cover"
+        />
+        <div class="slide-content">
+          <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">
+              Pengembangan Potensi
+            </h2>
+            <p class="text-lg md:text-xl mb-6">
+              Berbagai program ekstrakurikuler untuk mengasah bakat siswa
+            </p>
+            <a
+              href="#facility"
+              class="btn-primary px-6 py-3 rounded-full font-medium inline-block"
+              >Lihat Fasilitas</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-dots">
+        <div class="nav-dot active" data-slide="0"></div>
+        <div class="nav-dot" data-slide="1"></div>
+        <div class="nav-dot" data-slide="2"></div>
+      </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section id="profile" class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12" data-aos="fade-up">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
+            Profil Sekolah
+          </h2>
+          <div
+            class="section-divider mx-auto my-4 w-24 h-1 bg-blue-600 rounded-full"
+          ></div>
+          <p class="text-gray-600 max-w-3xl mx-auto">
+            SMKN 4 PEKANBARU adalah sekolah menengah kejuruan berbasis keterampilan kebekerjaan dengan
+            penekanan pada penguasaan pada skill agar siap terjun kelapangan kerja.
+          </p>
+        </div>
+
+        <div class="flex flex-col md:flex-row gap-8 items-center">
+
+          <div
+            class="w-full mb-8 md:w-1/2 md:mb-0 md:pr-8 flex justify-center"
+            data-aos="fade-right"
+          >
+            <div
+              class="relative w-full h-[300px] sm:h-[350px] md:h-[400px] [perspective:1000px]"
+            >
+              <div
+                class="w-full h-full transition-transform duration-700 transform-style-preserve-3d hover:rotate-y-180"
+              >
+                <div class="absolute w-full h-full backface-hidden">
+                  <img
+                    src="smkn4.jpeg"
+                    alt="alt2"
+                    class="rounded-xl shadow-xl w-full h-full object-cover"
+                  />
+                </div>
+                <div
+                  class="absolute w-full h-full rotate-y-180 backface-hidden rounded-xl shadow-xl overflow-hidden"
+                >
+                  <img
+                    src="smkn4.jpeg"
+                    alt="alt"
+                    class="w-full h-full object-cover"
+                  />
+                  <div
+                    class="absolute inset-0 bg-black/50 flex items-center justify-center px-4"
+                  >
+                    <p
+                      class="text-white font-semibold text-xl text-center drop-shadow-lg leading-relaxed"
+                    >
+                      Sekolah SMKN 4 Pekanbaru<br />dengan kurikulum merdeka dan
+                      religius!
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="md:w-1/2" data-aos="fade-left">
+            <h3 class="text-2xl font-bold text-gray-800 mb-4">Visi</h3>
+            <p class="text-gray-700 mb-6">
+              Menjadi lembaga pendidikan unggulan yang mencetak generasi muda
+              berkualitas, berakhlak mulia, dan menguasai program keahlian yang di tujuinya.
+            </p>
+
+            <h3 class="text-2xl font-bold text-gray-800 mb-4">Misi</h3>
+            <ul class="text-gray-700 space-y-3">
+              <li
+                class="flex items-start"
+                data-aos="fade-up"
+                data-aos-delay="100"
+              >
+                <i class="fas fa-check-circle text-green-600 mt-1 mr-2"></i>
+                <span
+                  >Menyelenggarakan pendidikan berbasis nilai-nilai teknologi</span
+                >
+              </li>
+              <li
+                class="flex items-start"
+                data-aos="fade-up"
+                data-aos-delay="200"
+              >
+                <i class="fas fa-check-circle text-green-600 mt-1 mr-2"></i>
+                <span
+                  >Mengembangkan kompetensi siswa dalam berbagai hal</span
+                >
+              </li>
+              <li
+                class="flex items-start"
+                data-aos="fade-up"
+                data-aos-delay="300"
+              >
+                <i class="fas fa-check-circle text-green-600 mt-1 mr-2"></i>
+                <span>Membentuk karakter siswa yang berakhlak mulia</span>
+              </li>
+              <li
+                class="flex items-start"
+                data-aos="fade-up"
+                data-aos-delay="400"
+              >
+                <i class="fas fa-check-circle text-green-600 mt-1 mr-2"></i>
+                <span
+                  >Menyiapkan lulusan yang mampu bersaing di era digital</span
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Program Section -->
+    <section id="program" class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12" data-aos="fade-up" data-aos-delay="100">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
+            Program Keahlian
+          </h2>
+          <div
+            class="section-divider mx-auto my-4 w-24 h-1 bg-blue-600 rounded-full"
+          ></div>
+          <p class="text-gray-600 max-w-3xl mx-auto">
+            Berbagai program unggulan yang kami tawarkan untuk pengembangan
+            potensi siswa
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Program 1 -->
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border hover:border-green-600"
+            data-aos="zoom-in"
+            data-aos-delay="100"
+          >
+            <div class="h-48 overflow-hidden">
+              <img
+                src="akl.webp"
+                alt="Program Tahfizh Quran di SMA IT Nusantara dengan siswa sedang menghafal bersama"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+              />
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-gray-800 mb-2">
+                Akutansi
+              </h3>
+              <p class="text-gray-600 mb-4">
+                Program keahlian yang berpotensi memiliki peluang kerja yang besar selama
+                3 tahun belajar.
+              </p>
+              <a
+                href="#"
+                class="text-green-600 font-medium flex items-center group mt-auto"
+              >
+                Selengkapnya
+                <i
+                  class="fas fa-arrow-right ml-2 transition-transform duration-300 group-hover:translate-x-1"
+                ></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Program 2 -->
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border hover:border-green-600"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="h-48 overflow-hidden">
+              <img
+                src="tkj.webp"
+                alt="Laboratorium komputer SMA IT Nusantara dengan peralatan modern untuk pembelajaran coding"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+              />
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-gray-800 mb-2">
+                Teknik Komputer dan jaringan
+              </h3>
+              <p class="text-gray-600 mb-4">
+                Pembelajaran pemrograman, jaringan komputer, dan pengembangan
+                aplikasi website.
+              </p>
+              <a href="#" class="text-green-600 font-medium flex items-center">
+                Selengkapnya <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Program 3 -->
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border hover:border-green-600"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="h-48 overflow-hidden">
+              <img
+                src="dkv.webp"
+                alt="Kegiatan robotic club SMA IT Nusantara dengan siswa sedang merancang robot"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+              />
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-gray-800 mb-2">
+                Desain Komunikasi Visual
+              </h3>
+              <p class="text-gray-600 mb-4">
+                Pengembangan kompetensi dalam bidang desain dan seni
+                melalui berbagai proyek.
+              </p>
+              <a href="#" class="text-green-600 font-medium flex items-center">
+                Selengkapnya <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- TEKNIK KONSTRUKSI DAN PERUMAHAN -->
+<div
+  class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border hover:border-green-600"
+  data-aos="fade-up"
+  data-aos-delay="150"
+>
+  <div class="h-48 overflow-hidden">
+    <img
+      src="tkp.jpg"
+      alt="Program Teknik Konstruksi dan Perumahan SMKN 4 Pekanbaru"
+      class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+    />
+  </div>
+  <div class="p-6">
+    <h3 class="text-xl font-bold text-gray-800 mb-2">
+      Teknik Konstruksi dan Perumahan
+    </h3>
+    <p class="text-gray-600 mb-4">
+      Pembelajaran terkait konstruksi bangunan, perencanaan struktur, dan pekerjaan teknik sipil.
+    </p>
+    <a href="#" class="text-green-600 font-medium flex items-center">
+      Selengkapnya <i class="fas fa-arrow-right ml-2"></i>
+    </a>
+  </div>
+</div>
+
+<!-- KRIYA KREATIF KAYU DAN ROTAN -->
+<div
+  class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border hover:border-green-600"
+  data-aos="fade-up"
+  data-aos-delay="200"
+>
+  <div class="h-48 overflow-hidden">
+    <img
+      src="k3r.webp"
+      alt="Program Kriya Kreatif Kayu dan Rotan SMKN 4 Pekanbaru"
+      class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+    />
+  </div>
+  <div class="p-6">
+    <h3 class="text-xl font-bold text-gray-800 mb-2">
+      Kriya Kreatif Kayu dan Rotan
+    </h3>
+    <p class="text-gray-600 mb-4">
+      Fokus pada pembuatan produk kayu & rotan kreatif menggunakan teknik ukir dan desain modern.
+    </p>
+    <a href="#" class="text-green-600 font-medium flex items-center">
+      Selengkapnya <i class="fas fa-arrow-right ml-2"></i>
+    </a>
+  </div>
+</div>
+
+<!-- KRIYA KREATIF BATIK DAN TEKSTIL -->
+<div
+  class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border hover:border-green-600"
+  data-aos="fade-up"
+  data-aos-delay="250"
+>
+  <div class="h-48 overflow-hidden">
+    <img
+      src="kkbt.webp"
+      alt="Program Batik dan Tekstil SMKN 4 Pekanbaru"
+      class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+    />
+  </div>
+  <div class="p-6">
+    <h3 class="text-xl font-bold text-gray-800 mb-2">
+      Kriya Kreatif Batik dan Tekstil
+    </h3>
+    <p class="text-gray-600 mb-4">
+      Mempelajari teknik batik, pewarnaan kain, dan produksi tekstil kreatif dengan kualitas seni tinggi.
+    </p>
+    <a href="#" class="text-green-600 font-medium flex items-center">
+      Selengkapnya <i class="fas fa-arrow-right ml-2"></i>
+    </a>
+  </div>
+</div>
+
+<!-- DESAIN PERMODELAN DAN INFORMASI BANGUNAN -->
+<div
+  class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border hover:border-green-600"
+  data-aos="fade-up"
+  data-aos-delay="300"
+>
+  <div class="h-48 overflow-hidden">
+    <img
+      src="dpib.jpg"
+      alt="Program Desain Permodelan dan Informasi Bangunan SMKN 4 Pekanbaru"
+      class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+    />
+  </div>
+  <div class="p-6">
+    <h3 class="text-xl font-bold text-gray-800 mb-2">
+      Desain Permodelan dan Informasi Bangunan
+    </h3>
+    <p class="text-gray-600 mb-4">
+      Belajar menggambar teknik, CAD, desain bangunan modern & pengelolaan informasi konstruksi.
+    </p>
+    <a href="#" class="text-green-600 font-medium flex items-center">
+      Selengkapnya <i class="fas fa-arrow-right ml-2"></i>
+    </a>
+  </div>
+</div>
+
+<!-- DESAIN DAN PRODUKSI BUSANA -->
+<div
+  class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border hover:border-green-600"
+  data-aos="fade-up"
+  data-aos-delay="350"
+>
+  <div class="h-48 overflow-hidden">
+    <img
+      src="tb.webp"
+      alt="Program Desain dan Produksi Busana SMKN 4 Pekanbaru"
+      class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+    />
+  </div>
+  <div class="p-6">
+    <h3 class="text-xl font-bold text-gray-800 mb-2">
+      Desain dan Produksi Busana
+    </h3>
+    <p class="text-gray-600 mb-4">
+      Pembelajaran desain fashion, pola, produksi busana modern & tekstil kreatif.
+    </p>
+    <a href="#" class="text-green-600 font-medium flex items-center">
+      Selengkapnya <i class="fas fa-arrow-right ml-2"></i>
+    </a>
+  </div>
+</div>
+        </div>
+      </div>
+    </section>
+
+<section class="ekskul-section">
+    <h2 class="ekskul-title">Ekstrakurikuler</h2>
+
+    <div class="ekskul-container">
+
+        <!-- 1. PEMBINAAN KARAKTER -->
+        <div class="ekskul-card">
+            <div class="ekskul-icon">👨‍✈️</div>
+            <h3>PEMBINAAN KARAKTER & KEPEMIMPINAN</h3>
+            <p>
+                Salah satu ekstrakurikuler yang paling banyak diminati untuk 
+                membentuk kepribadian dan kepemimpinan yaitu <b>PASUS</b> dan <b>PRAMUKA</b>.
+            </p>
+        </div>
+
+        <!-- 2. KEAGAMAAN, KESENIAN & SASTRA -->
+        <div class="ekskul-card">
+            <div class="ekskul-icon">🕌</div>
+            <h3>KEAGAMAAN, KESENIAN & SASTRA</h3>
+            <p>
+                Bidang Keagamaan yaitu <b>Rohis</b>. Bidang Kesenian yaitu 
+                <b>Seni Musik</b> dan <b>Seni Tari</b>. Bidang Sastra yaitu 
+                <b>Jurnalistik</b>.
+            </p>
+        </div>
+
+        <!-- 3. OLAHRAGA & BELA DIRI -->
+        <div class="ekskul-card">
+            <div class="ekskul-icon">🏀</div>
+            <h3>OLAHRAGA & BELA DIRI</h3>
+            <p>
+                Olahraga: <b>Sepak Bola</b>, <b>Futsal</b>, <b>Bola Volly</b>, 
+                <b>Badminton</b>, <b>Basket</b>.  
+                Bela diri: <b>Taekwondo</b>, <b>Karate</b>, <b>Silat</b>.
+            </p>
+        </div>
+
+        <!-- 4. LINGKUNGAN & KESEHATAN -->
+        <div class="ekskul-card">
+            <div class="ekskul-icon">💚</div>
+            <h3>LINGKUNGAN & KESEHATAN</h3>
+            <p>
+                Bidang lingkungan: <b>Kompos</b>, <b>Kelompok Siswa Peduli AIDS (KSPA)</b>, 
+                <b>Remaja Cinta Lingkungan (RCL)</b>.  
+                Kesehatan: <b>PMR</b>.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- Facility Section -->
+    <section id="facility" class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12" data-aos="fade-up">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
+            Fasilitas Sekolah
+          </h2>
+          <div
+            class="section-divider mx-auto my-4 w-24 h-1 bg-blue-600 rounded-full"
+          ></div>
+          <p class="text-gray-600 max-w-3xl mx-auto">
+            Fasilitas modern dan lengkap untuk mendukung proses pembelajaran
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Fasilitas 1 -->
+          <div
+            class="bg-white rounded-lg p-6 shadow-md flex items-start transition-transform transform hover:-translate-y-2 hover:shadow-xl hover:shadow-green-100 hover:border hover:border-green-500/30 duration-300 ease-out"
+            data-aos="zoom-in-up"
+          >
+            <div
+              class="text-green-600 text-3xl mr-4 transition-transform duration-300 group-hover:scale-105"
+            >
+              <i class="fas fa-laptop"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-gray-800 mb-2">
+                Laboratorium Informatika
+              </h3>
+              <p class="text-gray-600">
+                Ruangan ber-AC dengan perangkat komputer terbaru dan koneksi
+                internet cepat.
+              </p>
+            </div>
+          </div>
+
+          <!-- Fasilitas 2 -->
+          <div
+            class="bg-white rounded-lg p-6 shadow-md flex items-start transition-transform transform hover:-translate-y-2 hover:shadow-xl hover:shadow-green-100 hover:border hover:border-green-500/30 duration-300 ease-out"
+            data-aos="zoom-in-up"
+          >
+            <div
+              class="text-green-600 text-3xl mr-4 transition-transform duration-300 group-hover:scale-105"
+            >
+              <i class="fas fa-mosque"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-gray-800 mb-2">Musholla</h3>
+              <p class="text-gray-600">
+                Tempat ibadah yang nyaman dengan fasilitas wudhu yang memadai.
+              </p>
+            </div>
+          </div>
+
+          <!-- Fasilitas 3 -->
+          <div
+            class="bg-white rounded-lg p-6 shadow-md flex items-start transition-transform transform hover:-translate-y-2 hover:shadow-xl hover:shadow-green-100 hover:border hover:border-green-500/30 duration-300 ease-out"
+            data-aos="zoom-in-up"
+          >
+            <div
+              class="text-green-600 text-3xl mr-4 transition-transform duration-300 group-hover:scale-105"
+            >
+              <i class="fas fa-book"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-gray-800 mb-2">Perpustakaan</h3>
+              <p class="text-gray-600">
+                Koleksi buku lengkap dengan ruang baca yang nyaman dan sistem
+                digital.
+              </p>
+            </div>
+          </div>
+
+          <!-- Fasilitas 5 -->
+          <div
+            class="bg-white rounded-lg p-6 shadow-md flex items-start transition-transform transform hover:-translate-y-2 hover:shadow-xl hover:shadow-green-100 hover:border hover:border-green-500/30 duration-300 ease-out"
+            data-aos="zoom-in-up"
+          >
+            <div
+              class="text-green-600 text-3xl mr-4 transition-transform duration-300 group-hover:scale-105"
+            >
+              <i class="fas fa-basketball-ball"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-gray-800 mb-2">
+                Lapangan Olahraga
+              </h3>
+              <p class="text-gray-600">
+                Lapangan basket, futsal, takrau, badminton, dan voli dengan standar kompetisi.
+              </p>
+            </div>
+          </div>
+
+          <!-- Fasilitas 6 -->
+          <div
+            class="bg-white rounded-lg p-6 shadow-md flex items-start transition-transform transform hover:-translate-y-2 hover:shadow-xl hover:shadow-green-100 hover:border hover:border-green-500/30 duration-300 ease-out"
+            data-aos="zoom-in-up"
+          >
+            <div
+              class="text-green-600 text-3xl mr-4 transition-transform duration-300 group-hover:scale-105"
+            >
+              <i class="fas fa-wifi"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-gray-800 mb-2">WiFi Area</h3>
+              <p class="text-gray-600">
+                Akses internet nirkabel kecepatan tinggi di seluruh area
+                sekolah.
+              </p>
+            </div>
+          </div>
+          <!-- Fasilitas 7 - Labor Lengkap Tiap Jurusan -->
+<div
+  class="bg-white rounded-lg p-6 shadow-md flex items-start transition-transform transform hover:-translate-y-2 hover:shadow-xl hover:shadow-green-100 hover:border hover:border-green-500/30 duration-300 ease-out"
+  data-aos="zoom-in-up"
+>
+  <div
+    class="text-green-600 text-3xl mr-4 transition-transform duration-300 group-hover:scale-105"
+  >
+    <i class="fas fa-microscope"></i>
+  </div>
+  <div>
+    <h3 class="text-xl font-bold text-gray-800 mb-2">
+      Workshop Keahlian
+    </h3>
+    <p class="text-gray-600">
+      Labor khusus untuk TKJ, TB, KKBT, K3R, TKP, AKL, dan jurusan lain dengan alat praktik modern.
+    </p>
+  </div>
+</div>
+
+<!-- Fasilitas 9 - Kantin -->
+<div
+  class="bg-white rounded-lg p-6 shadow-md flex items-start transition-transform transform hover:-translate-y-2 hover:shadow-xl hover:shadow-green-100 hover:border hover:border-green-500/30 duration-300 ease-out"
+  data-aos="zoom-in-up"
+>
+  <div class="text-green-600 text-3xl mr-4"><i class="fas fa-utensils"></i></div>
+  <div>
+    <h3 class="text-xl font-bold text-gray-800 mb-2">Kantin</h3>
+    <p class="text-gray-600">
+      Area makan bersih dengan banyak pilihan makanan & minuman sehat.
+    </p>
+  </div>
+</div>
+
+<!-- Fasilitas 10 - WC Banyak Tersedia -->
+<div
+  class="bg-white rounded-lg p-6 shadow-md flex items-start transition-transform transform hover:-translate-y-2 hover:shadow-xl hover:shadow-green-100 hover:border hover:border-green-500/30 duration-300 ease-out"
+  data-aos="zoom-in-up"
+>
+  <div class="text-green-600 text-3xl mr-4"><i class="fas fa-restroom"></i></div>
+  <div>
+    <h3 class="text-xl font-bold text-gray-800 mb-2">
+      WC Banyak Tersedia
+    </h3>
+    <p class="text-gray-600">
+      Toilet bersih, rutin dibersihkan, dan tersebar di berbagai titik sekolah.
+    </p>
+  </div>
+</div>
+
+<!-- Fasilitas 11 - Pentas Seni -->
+<div
+  class="bg-white rounded-lg p-6 shadow-md flex items-start transition-transform transform hover:-translate-y-2 hover:shadow-xl hover:shadow-green-100 hover:border hover:border-green-500/30 duration-300 ease-out"
+  data-aos="zoom-in-up"
+>
+  <div class="text-green-600 text-3xl mr-4"><i class="fas fa-theater-masks"></i></div>
+  <div>
+    <h3 class="text-xl font-bold text-gray-800 mb-2">Pentas Seni</h3>
+    <p class="text-gray-600">
+      Panggung besar untuk acara sekolah, pentas seni, dan kegiatan OSIS.
+    </p>
+  </div>
+</div>
+
+<!-- Fasilitas 12 - Lapangan Serba Guna -->
+<div
+  class="bg-white rounded-lg p-6 shadow-md flex items-start transition-transform transform hover:-translate-y-2 hover:shadow-xl hover:shadow-green-100 hover:border hover:border-green-500/30 duration-300 ease-out"
+  data-aos="zoom-in-up"
+>
+  <div class="text-green-600 text-3xl mr-4"><i class="fas fa-running"></i></div>
+  <div>
+    <h3 class="text-xl font-bold text-gray-800 mb-2">
+      Lapangan Serba Guna
+    </h3>
+    <p class="text-gray-600">
+      Untuk upacara, olahraga, lomba besar, hingga acara sekolah.
+    </p>
+  </div>
+</div>
+
+<!-- Fasilitas 13 - Ruang UKS -->
+<div
+  class="bg-white rounded-lg p-6 shadow-md flex items-start transition-transform transform hover:-translate-y-2 hover:shadow-xl hover:shadow-green-100 hover:border hover:border-green-500/30 duration-300 ease-out"
+  data-aos="zoom-in-up"
+>
+  <div class="text-green-600 text-3xl mr-4"><i class="fas fa-briefcase-medical"></i></div>
+  <div>
+    <h3 class="text-xl font-bold text-gray-800 mb-2">Ruang UKS</h3>
+    <p class="text-gray-600">
+      Ruangan kesehatan lengkap untuk pertolongan pertama dan perawatan siswa.
+    </p>
+  </div>
+</div>
+
+<!-- Fasilitas 14 - Alat Musik -->
+<div
+  class="bg-white rounded-lg p-6 shadow-md flex items-start transition-transform transform hover:-translate-y-2 hover:shadow-xl hover:shadow-green-100 hover:border hover:border-green-500/30 duration-300 ease-out"
+  data-aos="zoom-in-up"
+>
+  <div class="text-green-600 text-3xl mr-4"><i class="fas fa-guitar"></i></div>
+  <div>
+    <h3 class="text-xl font-bold text-gray-800 mb-2">Alat Musik</h3>
+    <p class="text-gray-600">
+      Peralatan musik lengkap untuk ekstrakurikuler band & seni musik.
+    </p>
+  </div>
+</div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeri Section -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
+            Galeri Kegiatan
+          </h2>
+          <div class="section-divider"></div>
+          <p class="text-gray-600 max-w-3xl mx-auto">
+            Momen-momen berharga di SMKN 4 Pekanbaru
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+          <div class="overflow-hidden rounded-lg">
+            <img
+              src="berita archives.jpg"
+              alt="Kegiatan1"
+              class="w-full h-48 object-cover hover:scale-110 transition duration-300"
+            />
+          </div>
+
+          <div class="overflow-hidden rounded-lg">
+            <img
+              src="hari anak nasional.webp"
+              alt="Kegiatan2"
+              class="w-full h-48 object-cover hover:scale-110 transition duration-300"
+            />
+          </div>
+          <div class="overflow-hidden rounded-lg">
+            <img
+              src="HUT ke 80.webp"
+              alt="Kegiatan3"
+              class="w-full h-48 object-cover hover:scale-110 transition duration-300"
+            />
+          </div>
+          <div class="overflow-hidden rounded-lg">
+            <img
+              src="info 2.jpg"
+              alt="kegiatan4"
+              class="w-full h-48 object-cover hover:scale-110 transition duration-300"
+            />
+          </div>
+          <div class="overflow-hidden rounded-lg">
+            <img
+              src="info 3.jpg"
+              alt="Kegiatan5"
+              class="w-full h-48 object-cover hover:scale-110 transition duration-300"
+            />
+          </div>
+          <div class="overflow-hidden rounded-lg">
+            <img
+              src="informasi.jpg"
+              alt="Kegiatan6"
+              class="w-full h-48 object-cover hover:scale-110 transition duration-300"
+            />
+          </div>
+          <div class="overflow-hidden rounded-lg">
+            <img
+              src="kegiatan imtag.webp"
+              alt="kegiatan7"
+              class="w-full h-48 object-cover hover:scale-110 transition duration-300"
+            />
+          </div>
+           <div class="overflow-hidden rounded-lg">
+            <img
+              src="kegiatan sumpah pemuda.jpg"
+              alt="kegiatan7"
+              class="w-full h-48 object-cover hover:scale-110 transition duration-300"
+            />
+          </div>
+           <div class="overflow-hidden rounded-lg">
+            <img
+              src="Milad ke 30.jpg"
+              alt="kegiatan7"
+              class="w-full h-48 object-cover hover:scale-110 transition duration-300"
+            />
+          </div>
+           <div class="overflow-hidden rounded-lg">
+            <img
+              src="milad ke30.jpg"
+              alt="kegiatan7"
+              class="w-full h-48 object-cover hover:scale-110 transition duration-300"
+            />
+          </div>
+           <div class="overflow-hidden rounded-lg">
+            <img
+              src="milat ke 31.jpg"
+              alt="kegiatan7"
+              class="w-full h-48 object-cover hover:scale-110 transition duration-300"
+            />
+          </div>
+           <div class="overflow-hidden rounded-lg">
+            <img
+              src="momen pisah sambut.jpg"
+              alt="kegiatan7"
+              class="w-full h-48 object-cover hover:scale-110 transition duration-300"
+            />
+          </div>
+           <div class="overflow-hidden rounded-lg">
+            <img
+              src="pisah sambut.webp"
+              alt="kegiatan7"
+              class="w-full h-48 object-cover hover:scale-110 transition duration-300"
+            />
+          </div>
+           <div class="overflow-hidden rounded-lg">
+            <img
+              src="tiga.jpg"
+              alt="kegiatan7"
+              class="w-full h-48 object-cover hover:scale-110 transition duration-300"
+            />
+          </div>
+           <div class="overflow-hidden rounded-lg">
+            <img
+              src="senam.webp"
+              alt="kegiatan7"
+              class="w-full h-48 object-cover hover:scale-110 transition duration-300"
+            />
+          </div>
+           <div class="overflow-hidden rounded-lg">
+            <img
+              src="juara.webp"
+              alt="kegiatan7"
+              class="w-full h-48 object-cover hover:scale-110 transition duration-300"
+            />
+          </div>
+        </div>
+
+        <div class="text-center mt-8">
+          <a
+            href="#"
+            class="btn-primary px-6 py-3 rounded-full font-medium inline-block"
+            >Lihat Galeri Lainnya</a
+          >
+        </div>
+      </div>
+    </section>
+
+<main>
+    <section id="prestasi" class="py-16">
+  <h2 class="text-3xl font-bold text-center text-green-700 mb-10">
+    Prestasi Sekolah
+  </h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+    <!-- Prestasi 1 -->
+    <div class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border hover:border-green-600">
+      <div class="h-48 overflow-hidden">
+        <img src="1.webp" class="w-full h-full object-cover" alt="">
+      </div>
+      <div class="p-6">
+        <h3 class="text-xl font-bold text-gray-800 mb-2">SMKN 4 Pekanbaru Meraih Juara! Lomba IN2MF di Lampung</h3>
+        <p class="text-gray-600 mb-3"> SMK Negeri 4 Pekanbaru ditunjuk oleh Bank Indonesia untuk mewakili Riau mengikuti lomba Fashion Muslimah Internasional Indonesia ( Indonesia International Modest Fashion Festival / IN2MF )</p>
+        <span class="text-green-600 font-semibold">26 Juni 2024</span>
+      </div>
+    </div>
+
+    <!-- Prestasi 2 -->
+    <div class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border hover:border-green-600">
+      <div class="h-48 overflow-hidden">
+        <img src="2.webp" class="w-full h-full object-cover" alt="">
+      </div>
+      <div class="p-6">
+        <h3 class="text-xl font-bold text-gray-800 mb-2">“SMK Melaju!” 48 Siswa SMKN 4 Pekanbaru Masuk PTN Lewat Jalur SNBT</h3>
+        <p class="text-gray-600 mb-3">Prestasi membanggakan kembali ditorehkan oleh SMKN 4 Pekanbaru di tahun 2025. Sebanyak 48 siswa berhasil lolos Seleksi Nasional Berdasarkan Tes (SNBT) dan diterima di berbagai Perguruan Tinggi.</p>
+        <span class="text-green-600 font-semibold">03 Juni 2025</span>
+      </div>
+    </div>
+
+    <!-- Prestasi 3 -->
+    <div class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border hover:border-green-600">
+      <div class="h-48 overflow-hidden">
+        <img src="3.jpg" class="w-full h-full object-cover" alt="">
+      </div>
+      <div class="p-6">
+        <h3 class="text-xl font-bold text-gray-800 mb-2">“Luar biasa” 33 Siswa SMKN 4 Pekanbaru Lulus Perguruan Tinggi Jalur SNBP</h3>
+        <p class="text-gray-600 mb-3">20/03/2025, SMKN 4 Pekanbaru kembali menorah prestasi membanggakan sebanyak 33 siswa/i yang berhasil diterima di perguruan tinggi negeri melalui jalur Seleksi Nasional Berdasarkan Prestasi (SNBP).</p>
+        <span class="text-green-600 font-semibold">20 Maret 2025</span>
+      </div>
+    </div>
+
+    <!-- Prestasi 4 -->
+    <div class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border hover:border-green-600">
+      <div class="h-48 overflow-hidden">
+        <img src="4.jpg" class="w-full h-full object-cover" alt="">
+      </div>
+      <div class="p-6">
+        <h3 class="text-xl font-bold text-gray-800 mb-2">PMR SMK Negeri 4 Pekanbaru Berpartisipasi dalam Lomba Lintas Kota</h3>
+        <p class="text-gray-600 mb-3">Pada hari Sabtu 15 Februari 2025, anggota Palang Merah Remaja (PMR) SMK Negeri 4 Pekanbaru mengikuti Lomba Lintas Kota yang diselenggarakan di Markas PMI Kota.</p>
+        <span class="text-green-600 font-semibold">15 Februari 2025</span>
+      </div>
+    </div>
+
+    <!-- Prestasi 5 -->
+    <div class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border hover:border-green-600">
+      <div class="h-48 overflow-hidden">
+        <img src="5.jpg" class="w-full h-full object-cover" alt="">
+      </div>
+      <div class="p-6">
+        <h3 class="text-xl font-bold text-gray-800 mb-2">Kejuaraan Walikota Cup SMKN 4 Raih Medali Perunggu</h3>
+        <p class="text-gray-600 mb-3">Salam Prestasi !!!Alhamdulillah, ananda Adrian Yonatan kelas X TJKT 2 dan Farelino Afwa dari kelas X AKL 4 memperoleh medali perunggu (juara3) dalam Tournament Wali Kota</p>
+        <span class="text-green-600 font-semibold">21 Mei 2024</span>
+      </div>
+    </div>
+
+    <!-- Prestasi 6 -->
+    <div class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border hover:border-green-600">
+      <div class="h-48 overflow-hidden">
+        <img src="6.jpg" class="w-full h-full object-cover" alt="">
+      </div>
+      <div class="p-6">
+        <h3 class="text-xl font-bold text-gray-800 mb-2">Pasgapatih Memanggil 3, SMKN 4 Sabet Juara Umum</h3>
+        <p class="text-gray-600 mb-3">Minggu, 25 Februari 2024. SMK Negeri 4 Pekanbaru yang diwakili oleh PASUS SMKN 4 berhasil meraih Juara Umum di ajang Rasgapatih Memanggil</p>
+        <span class="text-green-600 font-semibold">25 Februari 2024</span>
+      </div>
+    </div>
+
+    <!-- Prestasi 7 -->
+    <div class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border hover:border-green-600">
+      <div class="h-48 overflow-hidden">
+        <img src="7.jpg" class="w-full h-full object-cover" alt="">
+      </div>
+      <div class="p-6">
+        <h3 class="text-xl font-bold text-gray-800 mb-2">Gacor ! SMKN 4 Juara 1 Tata Upacara Terbaik di ajang PPI Kota Pekanbaru</h3>
+        <p class="text-gray-600 mb-3">Minggu, 18 Februari 2024, SMK Negeri 4 Pekanbaru kembali mengukir prestasi, kali ini prestasi diraih oleh PASUS SMK Negeri 4 Pekanbaru dalam Lomba Peraturan Baris-Berbaris</p>
+        <span class="text-green-600 font-semibold">19 Februari 2024</span>
+      </div>
+    </div>
+
+    <!-- Prestasi 8 -->
+    <div class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border hover:border-green-600">
+      <div class="h-48 overflow-hidden">
+        <img src="8.jpg" class="w-full h-full object-cover" alt="">
+      </div>
+      <div class="p-6">
+        <h3 class="text-xl font-bold text-gray-800 mb-2">Timpur Rawamati Pasus SMKN 4 Sabet 9 Trophy di Ajang LKBB ke 3 Unilak Tahun 2024</h3>
+        <p class="text-gray-600 mb-3">Timpur Ramawati Pasus SMK Negeri 4 Pekanbaru sabet 9 Piala di ajang LKBB ke 3 Unilak Tahun 2024, kegiatan dilaksanakan pada hari Rabu tanggal 24 Januari 2024</p>
+        <span class="text-green-600 font-semibold">29 Januari 2024</span>
+      </div>
+    </div>
+
+    <!-- Prestasi 9 -->
+    <div class="bg-white rounded-lg shadow-md overflow-hidden transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:border hover:border-green-600">
+      <div class="h-48 overflow-hidden">
+        <img src="9.jpg" class="w-full h-full object-cover" alt="">
+      </div>
+      <div class="p-6">
+        <h3 class="text-xl font-bold text-gray-800 mb-2">SMKN 4 Sabet 2 Piala LKBB Rajawali Season 1 Se-Riau</h3>
+        <p class="text-gray-600 mb-3">SMK Negeri 4 Pekanbaru berhasil meraih 2 prestasi pada ajang Lomba Kreasi Baris-berbaris (LKBB) Rajawali Season 1 pada 30 September 2023. Kegiatan ini di taja oleh SMK Negeri 1 Pangkalan Kerinci.</p>
+        <span class="text-green-600 font-semibold">02 Oktober 2023</span>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+
+    <!-- Kontak & Peta Section -->
+    <section id="contact" class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
+            Hubungi Kami
+          </h2>
+          <div class="section-divider"></div>
+          <p class="text-gray-600 max-w-3xl mx-auto">
+            Kami siap menjawab pertanyaan Anda tentang SMKN 4 Pekanbaru
+          </p>
+        </div>
+
+        <div class="flex flex-col lg:flex-row gap-8">
+          <!-- Form Kontak -->
+          <div class="lg:w-1/2">
+            <div class="bg-white p-8 rounded-lg shadow-md">
+              <h3 class="text-2xl font-bold text-gray-800 mb-6">Kirim Pesan</h3>
+              <form>
+                <div class="mb-4">
+                  <label for="name" class="block text-gray-700 mb-2"
+                    >Nama Lengkap</label
+                  >
+                  <input
+                    type="text"
+                    id="name"
+                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-600"
+                  />
+                </div>
+                <div class="mb-4">
+                  <label for="email" class="block text-gray-700 mb-2"
+                    >Email</label
+                  >
+                  <input
+                    type="email"
+                    id="email"
+                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-600"
+                  />
+                </div>
+                <div class="mb-4">
+                  <label for="phone" class="block text-gray-700 mb-2"
+                    >Nomor Telepon</label
+                  >
+                  <input
+                    type="tel"
+                    id="phone"
+                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-600"
+                  />
+                </div>
+                <div class="mb-4">
+                  <label for="message" class="block text-gray-700 mb-2"
+                    >Pesan</label
+                  >
+                  <textarea
+                    id="message"
+                    rows="4"
+                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-600"
+                  ></textarea>
+                </div>
+                <button
+                  type="submit"
+                  class="btn-primary px-6 py-3 rounded-full font-medium w-full"
+                >
+                  Kirim Pesan
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Info Kontak & Peta -->
+          <div class="lg:w-1/2 space-y-6">
+            <div class="bg-white p-8 rounded-lg shadow-md">
+              <h3 class="text-2xl font-bold text-gray-800 mb-6">
+                Informasi Kontak
+              </h3>
+              <div class="space-y-4">
+                <div class="flex items-start">
+                  <div class="text-green-600 text-xl mr-4 mt-1">
+                    <i class="fas fa-map-marker-alt"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-gray-800">Alamat</h4>
+                    <p class="text-gray-600">
+                      <a href="https://maps.app.goo.gl/dggrP5rL6dYV7YTm6" target="_blank">
+                        Jl. Purwodadi - Panam, Kel. Sidomulyo Barat, Kec. Tuah Madani, Kota Pekanbaru, Riau 28294</a>
+                    </p>
+                  </div>
+                </div>
+                <div class="flex items-start">
+                  <div class="text-green-600 text-xl mr-4 mt-1">
+                    <i class="fas fa-phone-alt"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-gray-800">Telepon</h4>
+                    <p class="text-gray-600">(0761) 64562</p>
+                  </div>
+                </div>
+                <div class="flex items-start">
+                  <div class="text-green-600 text-xl mr-4 mt-1">
+                    <i class="fas fa-envelope"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-gray-800">Email</h4>
+                    <p class="text-gray-600">smkn4_pekanbaru@yahoo.co.id</p>
+                  </div>
+                </div>
+                <div class="flex items-start">
+                  <div class="text-green-600 text-xl mr-4 mt-1">
+                    <i class="fas fa-clock"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-gray-800">Jam Operasional</h4>
+                    <p class="text-gray-600">Senin-Jumat: 06.30 - 14.30 WIB</p>
+                    <p class="text-gray-600">Sabtu-Minggu: Tutup</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Peta Sekolah -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+              <div class="h-80 w-full">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.6918372752084!2d101.39831667459968!3d0.4562242995393117!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31d5ac60e2502ceb%3A0xc2a9f0976f58b748!2sSMKN%204%20Pekanbaru%20State%20Vocational%20School!5e0!3m2!1sen!2sid!4v1764915165431!5m2!1sen!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                  width="100%"
+                  height="100%"
+                  style="border: 0"
+                  allowfullscreen=""
+                  loading="lazy"
+                  title="Peta Lokasi SMKN 4 Pekanbaru"
+                  aria-label="Peta digital yang menampilkan lokasi SMA IT Nusantara di Jl. Pendidikan No. 123, Medan"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Tentang Sekolah -->
+          <div>
+            <h3 class="text-xl font-bold mb-4">Tentang Kami</h3>
+            <p class="text-gray-400 mb-4">
+              SMKN 4 Pekanbaru adalah sekolah menengah Kejuruan yang mendidik muridnya dengan
+              fokus pada pengembangan kompetensi teknologi informasi.
+            </p>
+           <div class="flex space-x-4">
+  <a href="https://facebook.com/SMKN 4 Pekanbaru" target="_blank" class="text-gray-400 hover:text-green-500 text-xl">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+
+  <a href="https://twitter.com" target="_blank" class="text-gray-400 hover:text-green-500 text-xl">
+    <i class="fab fa-twitter"></i>
+  </a>
+
+  <a href="https://instagram.com/@smknegeri4pekanbaru" target="_blank" class="text-gray-400 hover:text-green-500 text-xl">
+    <i class="fab fa-instagram"></i>
+  </a>
+
+  <a href="https://youtube.com" target="_blank" class="text-gray-400 hover:text-green-500 text-xl">
+    <i class="fab fa-youtube"></i>
+  </a>
+</div>
+
+          </div>
+
+          <!-- Link Cepat -->
+          <div>
+            <h3 class="text-xl font-bold mb-4">Link Cepat</h3>
+            <ul class="space-y-2">
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500"
+                  >Pendaftaran Online</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500"
+                  >Jadwal Pembelajaran</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500"
+                  >Kalender Akademik</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500"
+                  >E-Learning</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500">Karir</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Berita Terbaru -->
+          <div>
+            <h3 class="text-xl font-bold mb-4">Berita Terbaru</h3>
+            <div class="space-y-4">
+              <div>
+                <a href="#" class="text-green-500 hover:underline">
+                  Siswa SMKN 4 Pekanbaru Juara Umum Kompetisi LKBB
+                </a>
+                <p class="text-gray-500 text-sm">15 Mei 2023</p>
+              </div>
+              <div>
+                <a href="#" class="text-green-500 hover:underline">
+                  Peluncuran Program Baru: Kelas Intensif Coding
+                </a>
+                <p class="text-gray-500 text-sm">2 April 2023</p>
+              </div>
+              <div>
+                <a href="#" class="text-green-500 hover:underline">
+                  Kegiatan Merayakan Hari Ulang Tahun SMKN 4 Pekanbaru
+                </a>
+                <p class="text-gray-500 text-sm">15 Oktober 2025</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400"
+        >
+          <p>&copy; 2025 SMKN 4 Pekanbaru. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button
+      id="backToTop"
+      class="fixed bottom-8 right-8 bg-green-600 text-white p-3 rounded-full shadow-lg opacity-0 invisible transition-all duration-300"
+    >
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>

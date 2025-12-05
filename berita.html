@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SMKN 4 PEKANBARU - Sekolah Menengah Kejuruan</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+      <div
+        class="container mx-auto px-4 py-3 flex justify-between items-center"
+      >
+        <!-- Logo -->
+        <div class="flex items-center">
+          <img
+            src="logo.png"
+            alt="Logo SMKN4 pku"
+            class="mr-3"
+            width="50"
+            height="50"
+          />
+          <div>
+            <h1 class="text-lg font-bold text-gray-800">SMKN 4 Pekanbaru</h1>
+            <p class="text-xs text-gray-600">Sekolah Menengah Kejuruan</p>
+          </div>
+        </div>
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex space-x-8">
+          <a href="index.html" class="text-gray-800 hover:text-green-700 font-medium"
+            >Beranda</a
+          >
+          <a
+            href="guru.html"
+            class="text-gray-800 hover:text-green-700 font-medium"
+            >Guru</a
+          >
+          <a
+            href="berita.html"
+            class="text-gray-800 hover:text-green-700 font-medium"
+            >Berita</a
+          >
+          <a
+            href="ppdb.html"
+            class="text-gray-800 hover:text-green-700 font-medium"
+            >PPDB</a
+          >
+          <a
+            href="#contact"
+            class="text-gray-800 hover:text-green-700 font-medium"
+            >Kontak</a
+          >
+        </div>
+        <!-- Hamburger Icon -->
+        <button
+          id="menu-toggle"
+          class="md:hidden text-gray-800 focus:outline-none"
+        >
+          <i class="fas fa-bars text-xl"></i>
+        </button>
+      </div>
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="md:hidden hidden px-4 pb-4">
+        <a
+          href="index.html"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >Beranda</a
+        >
+        <a
+          href="guru.html"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >Guru</a
+        >
+        <a
+          href="berita.html"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >Berita</a
+        >
+        <a
+          href="ppdb.html"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >PPDB</a
+        >
+        <a
+          href="#contact"
+          class="block py-2 text-gray-800 hover:text-green-700 font-medium"
+          >Kontak</a
+        >
+      </div>
+    </nav>
+
+    <section class="news-section" id="berita">
+  <h2 class="section-title">Berita Sekolah</h2>
+
+  <div class="news-container">
+
+    <!-- ITEM 1 -->
+    <div class="news-card">
+      <div class="news-date">
+        <span class="day">25</span>
+        <span class="month">Nov</span>
+        <span class="year">2025</span>
+      </div>
+
+      <div class="news-image">
+        <img src="hari guru.webp" alt="Peringatan Hari Guru">
+      </div>
+
+      <div class="news-content">
+        <h3 class="news-title">
+          Peringatan Hari Guru Nasional dan PGRI ke-80 di SMK Negeri 4 Pekanbaru Penuh Warna, Apresiasi, dan Makna.
+        </h3>
+        <p class="news-summary">
+          SMK Negeri 4 Pekanbaru menggelar rangkaian kegiatan memperingati Hari Guru Nasional dan PGRI...SMK Negeri 4 Pekanbaru menggelar rangkaian kegiatan dalam rangka memperingati Hari Guru Nasional dan PGRI (Persatuan Guru Republik Indonesia) yang ke- 80 Tahun dengan meriah dan penuh makna pada Selasa, 25 November 2025.
+        </p>
+
+        <button class="read-more" data-id="1">Read More »</button>
+      </div>
+    </div>
+
+    <!-- ITEM 2 -->
+    <div class="news-card">
+      <div class="news-date">
+        <span class="day">21</span>
+        <span class="month">Nov</span>
+        <span class="year">2025</span>
+      </div>
+
+      <div class="news-image">
+        <img src="akhi ijo.webp" alt="Lomba Kompetensi Siswa 2025">
+      </div>
+
+      <div class="news-content">
+        <h3 class="news-title">
+          Aksi Hijau SMK Negeri 4 Pekanbaru! Berkontribusi Pada Kelestarian Alam
+        </h3>
+        <p class="news-summary">
+       Pada tanggal 21 November 2025, SMK Negeri 4 Pekanbaru berpartisipasi dalam kegiatan menanam pohon serentak yang diselenggarakan oleh Polri Daerah Riau Resor Kota Pekanbaru Sektor Binawidya di Danau Kayangan Rumbai. Kegiatan ini dihadiri oleh Walikota Pekanbaru Agung Nugroho, dan Bapak Heri Heryawan, yang mewakili Kapolda Riau.
+
+Dalam sambutannya, Bapak Heri Heryawan menekankan pentingnya menjaga lingkungan dan melestarikan alam.
+        </p>
+
+        <button class="read-more" data-id="2">Read More »</button>
+      </div>
+    </div>
+
+    <!-- ITEM 3 -->
+    <div class="news-card">
+      <div class="news-date">
+        <span class="day">07</span>
+        <span class="month">Nov</span>
+        <span class="year">2025</span>
+      </div>
+
+      <div class="news-image">
+        <img src="10.webp" alt="Lomba Kompetensi Siswa 2025">
+      </div>
+
+      <div class="news-content">
+        <h3 class="news-title">
+          SMK Negeri 4 Pekanbaru Gelar Kegiatan Tes Psikologi di Laboratorium TJKT dan AKL
+        </h3>
+        <p class="news-summary">
+     SMK Negeri 4 Pekanbaru mengadakan kegiatan tes psikologi pada Jumat, 07 November 2025. Kegiatan ini dilaksanakan dilaboratorium TJKT (Teknik Jaringan Komputer dan Telekomunikasi) dan AKL (Akuntansi dan Keuangan Lembaga).
+
+Kegiatan ini diikuti oleh anggota Pramuka SMK Negeri 4 Pekanbaru, yang dibagi dalam dua ruangan, masing-masing diisi oleh 25 siswa. Kegiatan ini juga dihadiri oleh guru pendamping yaitu Ibu Kencono Rukmi FM S.Pd.
+        </p>
+
+        <button class="read-more" data-id="3">Read More »</button>
+      </div>
+    </div>
+
+    <!-- ITEM 4 -->
+    <div class="news-card">
+      <div class="news-date">
+        <span class="day">07</span>
+        <span class="month">Nov</span>
+        <span class="year">2025</span>
+      </div>
+
+      <div class="news-image">
+        <img src="11.webp" alt="Lomba Kompetensi Siswa 2025">
+      </div>
+
+      <div class="news-content">
+        <h3 class="news-title">
+         Yamaha Youth Community Got Talent 2025 di SMK Negeri 4 Pekanbaru
+        </h3>
+        <p class="news-summary">
+       Pada Jumat 7 November 2025, SMK Negeri 4 Pekanbaru mengadakan acara bersama Yamaha dalam rangka kegiatan Yamaha Youth Community Got Talent 2025 yang berlangsung di Pentas Seni SMKN 4 Pekanbaru dengan tema “Shine and Unstoppable: Bakat Terpendam? Saatnya Menyala!”
+
+Yamaha tidak hanya hadir di SMKN 4, tetapi juga sekolah yang terpilih di Kota Pekanbaru. Kegiatan ini bertujuan untuk menyalurkan serta mewadahi bakat-bakat terpendam para siswa/i
+        </p>
+
+        <button class="read-more" data-id="4">Read More »</button>
+      </div>
+    </div>
+
+    <!-- ITEM 5 -->
+    <div class="news-card">
+      <div class="news-date">
+        <span class="day">03</span>
+        <span class="month">Nov</span>
+        <span class="year">2025</span>
+      </div>
+
+      <div class="news-image">
+        <img src="12.webp" alt="Lomba Kompetensi Siswa 2025">
+      </div>
+
+      <div class="news-content">
+        <h3 class="news-title">
+         Pelaksanaan Ujian Tes Kemampuan Akademik (TKA) di SMK Negeri 4 Pekanbaru Tahun 2025
+        </h3>
+        <p class="news-summary">
+      Pada tanggal 24-30 oktober, SMK Negeri 4 Pekanbaru melaksanakan sebuah simulasi Tes Kemampuan Akademik (TKA) bagi siswa/i kelas XII. Kegiatan ini diadakan di ruang laboratorium setiap jurusan di SMKN 4 Pekanbaru.
+
+Tanggal 3-6 November 2025, siswa/i melaksanakan ujian TKA secara resmi yang di awasi oleh pengawas pilihan. Ujian TKA ini dilaksanakan dalam tiga gelombang,sehingga para siswa mengikuti ujian secara bergantian.
+        </p>
+
+        <button class="read-more" data-id="5">Read More »</button>
+      </div>
+    </div>
+
+    <!-- ITEM 6 -->
+    <div class="news-card">
+      <div class="news-date">
+        <span class="day">28</span>
+        <span class="month">Okt</span>
+        <span class="year">2025</span>
+      </div>
+
+      <div class="news-image">
+        <img src="13.webp" alt="Lomba Kompetensi Siswa 2025">
+      </div>
+
+      <div class="news-content">
+        <h3 class="news-title">
+         Meriahnya Sumpah Pemuda di SMKN 4 Pekanbaru!
+        </h3>
+        <p class="news-summary">
+      Pada 28 Oktober 2025, SMK Negeri 4 Pekanbaru mengadakan peringatan Hari Sumpah Pemuda yang ke 97, siswa/i turut serta mengenakan pakaian adat dari berbagai daerah untuk memeriahkan acara yang sedang berlangsung.
+
+Bapak Djunaidi M. Pd selaku kepala sekolah SMK Negeri 4 Pekanbaru, memberikan motivasi, mengingatkan siswa/i mengenai sejarah serta semangat Sumpah Pemuda, dan mengembangkan potensi diri, meningkatkan keterampilan, pengetahuan, serta memiliki karakter yang baik dan akhlak mulia.
+        </p>
+
+        <button class="read-more" data-id="6">Read More »</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- POPUP MODAL -->
+<div id="modalBerita" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+
+    <h2 id="modalTitle"></h2>
+    <img id="modalImg" class="modal-img" />
+
+    <p id="modalText"></p>
+  </div>
+</div>
+
+ <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Tentang Sekolah -->
+          <div>
+            <h3 class="text-xl font-bold mb-4">Tentang Kami</h3>
+            <p class="text-gray-400 mb-4">
+              SMKN 4 Pekanbaru adalah sekolah menengah Kejuruan yang mendidik muridnya dengan
+              fokus pada pengembangan kompetensi teknologi informasi.
+            </p>
+           <div class="flex space-x-4">
+  <a href="https://facebook.com/SMKN 4 Pekanbaru" target="_blank" class="text-gray-400 hover:text-green-500 text-xl">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+
+  <a href="https://twitter.com" target="_blank" class="text-gray-400 hover:text-green-500 text-xl">
+    <i class="fab fa-twitter"></i>
+  </a>
+
+  <a href="https://instagram.com/@smknegeri4pekanbaru" target="_blank" class="text-gray-400 hover:text-green-500 text-xl">
+    <i class="fab fa-instagram"></i>
+  </a>
+
+  <a href="https://youtube.com" target="_blank" class="text-gray-400 hover:text-green-500 text-xl">
+    <i class="fab fa-youtube"></i>
+  </a>
+</div>
+
+          </div>
+
+          <!-- Link Cepat -->
+          <div>
+            <h3 class="text-xl font-bold mb-4">Link Cepat</h3>
+            <ul class="space-y-2">
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500"
+                  >Pendaftaran Online</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500"
+                  >Jadwal Pembelajaran</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500"
+                  >Kalender Akademik</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500"
+                  >E-Learning</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 hover:text-green-500">Karir</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Berita Terbaru -->
+          <div>
+            <h3 class="text-xl font-bold mb-4">Berita Terbaru</h3>
+            <div class="space-y-4">
+              <div>
+                <a href="#" class="text-green-500 hover:underline">
+                  Siswa SMKN 4 Pekanbaru Juara Umum Kompetisi LKBB
+                </a>
+                <p class="text-gray-500 text-sm">15 Mei 2023</p>
+              </div>
+              <div>
+                <a href="#" class="text-green-500 hover:underline">
+                  Peluncuran Program Baru: Kelas Intensif Coding
+                </a>
+                <p class="text-gray-500 text-sm">2 April 2023</p>
+              </div>
+              <div>
+                <a href="#" class="text-green-500 hover:underline">
+                  Kegiatan Merayakan Hari Ulang Tahun SMKN 4 Pekanbaru
+                </a>
+                <p class="text-gray-500 text-sm">15 Oktober 2025</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400"
+        >
+          <p>&copy; 2025 SMKN 4 Pekanbaru. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button
+      id="backToTop"
+      class="fixed bottom-8 right-8 bg-green-600 text-white p-3 rounded-full shadow-lg opacity-0 invisible transition-all duration-300"
+    >
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>
